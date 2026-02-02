@@ -1,0 +1,6 @@
+uploads/
+scanned_docs/
+PHPMailer-master/
+*.log
+.env
+SIP Record/
